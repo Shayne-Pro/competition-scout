@@ -1316,7 +1316,7 @@
    "mandatory": true
   },
   "submit": {
-   "text": "终交 12 月 5 日 AoE（FAQ：final submission deadline is Dec 5 AoE）→ 北京 12/6 19:59；原记 11/29，已延期；榜单 Final intake 11/23 AoE 为分批接收节点",
+   "text": "终交 12 月 5 日 AoE（页面顶部 close Dec 5, 2026 AoE，榜单 Final intake 同为 Dec 5, 2026 AoE，倒计时已归零）→ 北京 12/6 19:59，已截止",
    "day": "2026-12-06",
    "instant": "2026-12-06T11:59:00Z",
    "kind": "deadline",
@@ -1325,11 +1325,11 @@
   "requirements": "每队 2–5 人，每人仅一队；全球学生、研究者、产业团队与爱好者均可参加；提交 .spipe 标准化方案；外部数据与预训练工件须参与者自建或公开可取并披露来源；仅当并入核心 toolkit 才需 Apache 2.0 授权。",
   "award": "总奖池 $40k+（每赛道前三名现金奖）+ NeurIPS 2026 workshop 报告邀请；受 EU/US 制裁与付款可行性限制，无法付款时顺延给下一名。",
   "url": "https://steerability.github.io/competition/",
-  "status": "submission",
-  "warning": "报名已于 11/1 AoE 关闭；终交由 11/29 延至 12/5 AoE（页面顶部与 FAQ 一致），Final intake 11/23 AoE 已过、属分批接收节点而非截止。获奖须能提供完整复现材料，且至少一名成员在 NeurIPS 2026 workshop 现场或线上报告；奖金受 EU/US 制裁与跨境付款限制。",
+  "status": "closed",
+  "warning": "报名已于 11/1 AoE 关闭；终交 12/5 AoE 已截止、榜单关闭。获奖须能提供完整复现材料，且至少一名成员在 NeurIPS 2026 workshop 现场或线上报告；奖金受 EU/US 制裁与跨境付款限制。",
   "note": "",
   "priority": 2,
-  "verifiedAt": "2026-12-03T16:54:21+08:00",
+  "verifiedAt": "2026-12-08T13:22:14+08:00",
   "sources": [
    {
     "label": "official",
@@ -1342,23 +1342,19 @@
   "venue": "NeurIPS 2026",
   "verification": {
    "state": "verified",
-   "attemptedAt": "2026-12-03T16:54:21+08:00",
+   "attemptedAt": "2026-12-08T13:22:14+08:00",
    "evidence": [
     {
-     "quote": "The final submission deadline is Dec 5 AoE.",
+     "quote": "close Dec 5, 2026 AoE",
      "url": "https://steerability.github.io/competition/"
     },
     {
-     "quote": "Final intake: Nov 23, 2026 AoE",
-     "url": "https://steerability.github.io/competition/"
-    },
-    {
-     "quote": "registration closes Nov 1 AoE",
+     "quote": "Final intake: Dec 5, 2026 AoE",
      "url": "https://steerability.github.io/competition/"
     }
    ],
-   "runId": "workbuddy-agent-2026-12-03",
-   "verifiedAt": "2026-12-03T16:54:21+08:00"
+   "runId": "workbuddy-agent-2026-12-08",
+   "verifiedAt": "2026-12-08T13:22:14+08:00"
   },
   "verifiedBy": "agent"
  },
@@ -1447,23 +1443,23 @@
   ],
   "task": "从图片和 PDF 恢复复杂表格、提取内容并做简单推理，提交 Excel 结果。",
   "entry": {
-   "text": "长期赛：每季度一个赛季，赛季提交截止一般为最后一日中午 12:00；10/7 页面倒计时报名剩 86 日",
+   "text": "长期赛：每自然季度一个赛季（官网举例 2026.7.1–2026.9.30），不设单独报名截止",
    "day": null,
    "instant": null
   },
   "submit": {
-   "text": "季度赛；总活动页列至 12/31",
+   "text": "2026 Q4 赛季 12/31 12:00 截止（官网：赛季提交截止一般为最后一日中午 12 点），随后开 2027 Q1 新赛季；总活动页列至 12/31",
    "day": null,
    "instant": null
   },
   "requirements": "仅限个人（不允许多人组队）；必须且仅能使用阿里云通义千问 Qwen 系列模型，全部模型调用/工具/算力须来自阿里云云端体系；须先观看知乎知学堂《AI大模型应用开发实战营》课程；答案须程序自动生成并按 Excel 规范提交；需实名认证。",
-  "award": "每季度 ¥20,000",
+  "award": "每季度 ¥20,000：一等奖 1 名 ¥6,000、二等奖 2 名各 ¥4,000、三等奖 3 名各 ¥2,000",
   "url": "https://tianchi.aliyun.com/competition/entrance/532510",
   "status": "open",
-  "warning": "强制观看配套课程后方可参赛；非阿里云来源模型直接判无效；总活动页 12/31 不是季度截止日。",
+  "warning": "仅限个人参赛、不接受组队；必须且仅能使用阿里云通义千问 Qwen 系列模型，全部模型调用/工具/算力须来自阿里云云端体系，非阿里云来源直接判无效；须先看完配套课程再参赛，需实名认证。",
   "note": "",
   "priority": 5,
-  "verifiedAt": "2026-10-07T10:26:54+08:00",
+  "verifiedAt": "2026-12-08T13:22:14+08:00",
   "sources": [
    {
     "label": "official",
@@ -1472,7 +1468,23 @@
   ],
   "old": [],
   "venue": "",
-  "verifiedBy": "agent"
+  "verifiedBy": "agent",
+  "verification": {
+   "state": "verified",
+   "attemptedAt": "2026-12-08T13:22:14+08:00",
+   "evidence": [
+    {
+     "quote": "每自然季度（如2026.7.1-2026.9.30)为一个赛季",
+     "url": "https://tianchi.aliyun.com/competition/entrance/532510"
+    },
+    {
+     "quote": "赛季提交截止时间一般为最后一日中午12点",
+     "url": "https://tianchi.aliyun.com/competition/entrance/532510"
+    }
+   ],
+   "runId": "workbuddy-agent-2026-12-08",
+   "verifiedAt": "2026-12-08T13:22:14+08:00"
+  }
  },
  {
   "id": "uniagent",
@@ -2024,7 +2036,7 @@
   "warning": "timeline 页仍读不出内容；GC 记录 end_date 由 2026-11-30 改为 2027-01-17T22:59Z（11/27 修改），与官网「Part of ISBI 2027」一致，但评测期分段与提交次数无法复核。",
   "note": "",
   "priority": 2,
-  "verifiedAt": "2026-12-03T16:54:21+08:00",
+  "verifiedAt": "2026-12-08T13:22:14+08:00",
   "sources": [
    "https://lightmycells2.grand-challenge.org/evaluation/",
    "https://lightmycells2.grand-challenge.org/evaluation/",
@@ -2047,23 +2059,19 @@
   "verifiedBy": "agent",
   "verification": {
    "state": "verified",
-   "attemptedAt": "2026-12-03T16:54:21+08:00",
+   "attemptedAt": "2026-12-08T13:22:14+08:00",
    "evidence": [
     {
      "quote": "Part of ISBI 2027",
      "url": "https://lightmycells2.grand-challenge.org/lightmycells2/"
     },
     {
-     "quote": "Co-author an academic paper with the organizing team",
-     "url": "https://lightmycells2.grand-challenge.org/prizes/"
-    },
-    {
-     "quote": "end_date\":\"2027-01-17T22:59:00Z",
-     "url": "https://grand-challenge.org/api/v1/challenges/lightmycells2/"
+     "quote": "bonuses will recognize code quality and accessibility, lightweight models",
+     "url": "https://lightmycells2.grand-challenge.org/lightmycells2/"
     }
    ],
-   "runId": "workbuddy-agent-2026-12-03",
-   "verifiedAt": "2026-12-03T16:54:21+08:00"
+   "runId": "workbuddy-agent-2026-12-08",
+   "verifiedAt": "2026-12-08T13:22:14+08:00"
   },
   "paper": "前三名与组织方共同署名学术论文（并支持开源代码接入 BioImage Model Zoo / Napari）"
  },
@@ -2420,17 +2428,17 @@
    "day": "2026-12-15",
    "instant": "2026-12-14T23:59:00Z",
    "kind": "deadline",
-   "text": "Final Submission Deadline December 14, 2026 11:59 PM UTC → 北京 12/15 07:59；Start 9/14",
+   "text": "Final Submission Deadline December 14, 2026 11:59 PM UTC → 北京 12/15 07:59；Entry 与 Team Merger 已于 December 7, 2026 11:59 PM UTC（北京 12/8 07:59）截止；Start 9/14",
    "timezone": "UTC"
   },
-  "requirements": "Notebook 代码赛（CPU/GPU ≤9 小时、无网络）；可用公开外部数据与预训练权重；MRR@25 评测（InChIKey14 匹配，不计立体/互变异构）。核验时 6,606 队。",
+  "requirements": "Notebook 代码赛（CPU/GPU ≤9 小时、无网络）；可用公开外部数据与预训练权重；MRR@25 评测（InChIKey14 匹配，不计立体/互变异构）。核验时 7,083 队、16,373 名报名者。",
   "award": "$50,000：$16,000/$12,000/$9,000/$7,000/$6,000",
   "url": "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra",
-  "status": "open",
+  "status": "submission",
   "warning": "",
   "note": "",
   "priority": 4,
-  "verifiedAt": "2026-12-03T16:54:21+08:00",
+  "verifiedAt": "2026-12-08T13:22:14+08:00",
   "sources": [
    "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra",
    {
@@ -2443,19 +2451,29 @@
   "verifiedBy": "agent",
   "verification": {
    "state": "verified",
-   "attemptedAt": "2026-12-03T16:54:21+08:00",
+   "attemptedAt": "2026-12-08T13:22:14+08:00",
    "evidence": [
     {
-     "quote": "12 days to go",
+     "quote": "December 14, 2026 - Final Submission Deadline.",
      "url": "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra"
     },
     {
-     "quote": "Merger & Entry",
+     "quote": "December 7, 2026 - Entry Deadline.",
+     "url": "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra"
+    },
+    {
+     "quote": "7,083 Teams",
      "url": "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra"
     }
    ],
-   "runId": "workbuddy-agent-2026-12-03",
-   "verifiedAt": "2026-12-03T16:54:21+08:00"
+   "runId": "workbuddy-agent-2026-12-08",
+   "verifiedAt": "2026-12-08T13:22:14+08:00"
+  },
+  "statusDerivation": {
+   "at": "2026-12-08T13:22:17+08:00",
+   "from": "open",
+   "to": "submission",
+   "basis": "known_deadlines"
   }
  },
  {
@@ -2536,7 +2554,7 @@
    "instant": null
   },
   "submit": {
-   "text": "September 1 – December 15, 2026（原记 11/30 已更正）；12/15 提交关闭、榜单冻结，随后做复现核查再公布名次",
+   "text": "September 1 – December 15, 2026（官网 Overview 原文 The challenge runs from September 1 through December 15, 2026，未给时刻）；12/15 提交关闭、榜单冻结，随后做复现核查再公布名次",
    "day": "2026-12-15",
    "instant": null,
    "kind": "deadline",
@@ -2549,7 +2567,7 @@
   "warning": "奖金以开源与复现为前提；UQ 赛道（climx-uq-track）为独立赛页，本库只跟踪主赛道。",
   "note": "",
   "priority": 4,
-  "verifiedAt": "2026-12-03T16:54:21+08:00",
+  "verifiedAt": "2026-12-08T13:22:14+08:00",
   "sources": [
    {
     "label": "official",
@@ -2560,19 +2578,23 @@
   "venue": "",
   "verification": {
    "state": "verified",
-   "attemptedAt": "2026-12-03T16:54:21+08:00",
+   "attemptedAt": "2026-12-08T13:22:14+08:00",
    "evidence": [
     {
-     "quote": "12 days to go",
+     "quote": "The challenge runs from September 1 through December 15, 2026",
      "url": "https://www.kaggle.com/competitions/climx-main-track"
     },
     {
-     "quote": "Does not award Points or Medals",
+     "quote": "The top three teams will be invited to contribute as co-authors",
+     "url": "https://www.kaggle.com/competitions/climx-main-track"
+    },
+    {
+     "quote": "Prizes totalling €3,300 are provided by ESA Φ-lab",
      "url": "https://www.kaggle.com/competitions/climx-main-track"
     }
    ],
-   "runId": "workbuddy-agent-2026-12-03",
-   "verifiedAt": "2026-12-03T16:54:21+08:00"
+   "runId": "workbuddy-agent-2026-12-08",
+   "verifiedAt": "2026-12-08T13:22:14+08:00"
   },
   "verifiedBy": "agent",
   "paper": "前三名受邀共同署名竞赛论文（投期刊）"
@@ -2874,7 +2896,7 @@
   "warning": "12/11 是 FinalTest 开启日，不是截止日；官网无时间线页，实际截止只能依 GC 赛程 end 12/31 22:59 UTC；TA36 赛道截止「约在 TopAneu 截止后 1–2 天」，官方未给确切日期。现在只能跑 validation。",
   "note": "TA36 需在隐藏的 TopBrain 测试集上预测 TopAneu 36 类血管，与官方 Docker 基线对比；36 类标注已随 Zenodo 数据发布。",
   "priority": 4,
-  "verifiedAt": "2026-12-03T16:54:21+08:00",
+  "verifiedAt": "2026-12-08T13:22:14+08:00",
   "sources": [
    {
     "label": "official",
@@ -2893,7 +2915,7 @@
   "verifiedBy": "agent",
   "verification": {
    "state": "verified",
-   "attemptedAt": "2026-12-03T16:54:21+08:00",
+   "attemptedAt": "2026-12-08T13:22:14+08:00",
    "evidence": [
     {
      "quote": "The tasks for veins and stenosis will take place from October through the end of December 2026.",
@@ -2904,8 +2926,8 @@
      "url": "https://topbrain2026.grand-challenge.org/"
     }
    ],
-   "runId": "workbuddy-agent-2026-12-03",
-   "verifiedAt": "2026-12-03T16:54:21+08:00"
+   "runId": "workbuddy-agent-2026-12-08",
+   "verifiedAt": "2026-12-08T13:22:14+08:00"
   }
  },
  {
@@ -2927,7 +2949,7 @@
    "timezone": "unknown"
   },
   "submit": {
-   "text": "训练期 7/13/2026–2/15/2027；validation 与 preliminary test 12/1 起、test（Docker，最多 2 次）1/29–2/15，全部至 2027-02-15 截止（GC 记录 end 2027-02-15 22:59 UTC → 北京 2/16 06:59）；结果 3/22 公布，MIDL 2027 展示",
+   "text": "训练期 7/13/2026–2/15/2027；validation 12/1 起，preliminary test 由 12/1 延至 2027-01-16 起，test（Docker，最多 2 次）1/29–2/15，全部至 2027-02-15 截止（GC 记录 end 2027-02-15 22:59 UTC → 北京 2/16 06:59）；结果 3/22 公布，MIDL 2027 展示",
    "day": "2027-02-16",
    "instant": "2027-02-16T06:59:00+08:00",
    "kind": "deadline",
@@ -2937,10 +2959,10 @@
   "award": "视经费情况可能发奖金（未承诺）；前三名受邀在 MIDL 2027 报告，须开源代码或 Docker；榜单排名公开",
   "url": "https://cobra2026.grand-challenge.org/",
   "status": "open",
-  "warning": "GC 列表写 Test phase 于 1/15 23:01 开启，官网时间线写 test 阶段 1/29–2/15，两者不一致（以时间线为准）；12/1 才开 validation 与 preliminary test，现在只能下载数据训练。前三名须赛后 14 天内开源，并须提交 LNCS 格式方法论文才具备获奖资格。",
+  "warning": "预赛验证榜（preliminary test）原定 12/1 开放，官网时间线已标注延后至 2027-01-16，test 阶段仍 1/29–2/15；每队 ≤5 人、一人一号；前三名须赛后 14 天内开源代码/权重/Docker，并须提交 LNCS 格式方法论文才具备获奖资格。",
   "note": "",
   "priority": 4,
-  "verifiedAt": "2026-11-20T10:07:00+08:00",
+  "verifiedAt": "2026-12-08T13:22:14+08:00",
   "sources": [
    {
     "label": "official",
@@ -2960,10 +2982,10 @@
   "verifiedBy": "agent",
   "verification": {
    "state": "verified",
-   "attemptedAt": "2026-11-20T10:07:00+08:00",
+   "attemptedAt": "2026-12-08T13:22:14+08:00",
    "evidence": [
     {
-     "quote": "Training phase (no submission limit) 13 Jul 2026 – 15 Feb 2027",
+     "quote": "Preliminary test phase (5 submissions total, in parallel with validation) 01 Dec 2026 – 15 Feb 2027 (start postponed to 16 Jan 2027)",
      "url": "https://cobra2026.grand-challenge.org/timetablerules/"
     },
     {
@@ -2971,16 +2993,12 @@
      "url": "https://cobra2026.grand-challenge.org/timetablerules/"
     },
     {
-     "quote": "Registration opens alongside the training data on 13/07/2026.",
-     "url": "https://cobra2026.grand-challenge.org/"
-    },
-    {
-     "quote": "Each team ranked among the top three will be invited to participate in this publication",
+     "quote": "Submit a paper reporting the details of the methods in a short or long LNCS format",
      "url": "https://cobra2026.grand-challenge.org/timetablerules/"
     }
    ],
-   "runId": "workbuddy-agent-2026-11-20",
-   "verifiedAt": "2026-11-20T10:07:00+08:00"
+   "runId": "workbuddy-agent-2026-12-08",
+   "verifiedAt": "2026-12-08T13:22:14+08:00"
   }
  },
  {
@@ -3119,7 +3137,7 @@
    "instant": null
   },
   "submit": {
-   "text": "Debug 4/7 起、Phase 1 7/10 起、Phase 3 10/28 上线、Phase 4 2026 年 11 月下旬上线；正式阶段提交截止日官方未公布",
+   "text": "Debug 4/7 起、Phase 1 7/10、Phase 3 10/28 已上线，Phase 4 官方标注 Late November 2026 live；正式阶段提交截止日官网仍未公布（GC 记录 end 2026-12-31 22:59 UTC）",
    "day": null,
    "instant": null,
    "kind": "unknown",
@@ -3132,7 +3150,7 @@
   "warning": "资格限制：只对持有 CE 认证产品的厂商开放，普通开发者无法报名——本条收录但保留资格说明，按「唯一排除规则是仅限学生」的口径不作排除。正式阶段截止日未公布。",
   "note": "官方时间线：3/31 网站上线与公开基线、4/7 Debug 阶段与数据集、7/10 Phase 1、10/28 Phase 3、11 月下旬 Phase 4；由 EIBALL 与 QMIC 组织、Radboud UMC 承办，SOLACE 项目资助。",
   "priority": 5,
-  "verifiedAt": "2026-11-20T10:07:00+08:00",
+  "verifiedAt": "2026-12-08T13:22:14+08:00",
   "sources": [
    "https://grand-challenge.org/challenges/",
    {
@@ -3148,7 +3166,7 @@
   "verifiedBy": "agent",
   "verification": {
    "state": "verified",
-   "attemptedAt": "2026-11-20T10:07:00+08:00",
+   "attemptedAt": "2026-12-08T13:22:14+08:00",
    "evidence": [
     {
      "quote": "Late November 2026: LUNOVO26 Phase 4 live.",
@@ -3159,8 +3177,8 @@
      "url": "https://lunovo26.grand-challenge.org/timeline/"
     }
    ],
-   "runId": "workbuddy-agent-2026-11-20",
-   "verifiedAt": "2026-11-20T10:07:00+08:00"
+   "runId": "workbuddy-agent-2026-12-08",
+   "verifiedAt": "2026-12-08T13:22:14+08:00"
   }
  },
  {
@@ -3323,7 +3341,7 @@
   "platform": "DrivenData",
   "priority": 4,
   "requirements": "个人或团队队长须为美国公民 / 永久居民（国籍限制而非学生限制，仍收录）；鼓励使用外部数据（需持有许可）；同一份提交在私有专家标签集与复核扩展标签集上分别评分。",
-  "status": "open",
+  "status": "closed",
   "submit": {
    "text": "Dec. 3, 2026, 10 p.m. UTC → 北京 12/4 06:00（官网 Competition End Date；核验时仍在接收提交）",
    "day": "2026-12-04",
@@ -3363,7 +3381,13 @@
   },
   "verifiedAt": "2026-12-03T16:54:21+08:00",
   "note": "",
-  "old": []
+  "old": [],
+  "statusDerivation": {
+   "at": "2026-12-08T13:22:17+08:00",
+   "from": "open",
+   "to": "closed",
+   "basis": "known_deadlines"
+  }
  },
  {
   "id": "panther-challenge",
@@ -3919,7 +3943,7 @@
   "warning": "两轮论文截止不同：Round One 论文 11/13、终轮论文与终交同为 1/15；论文奖按质量与新颖性评，与主榜指标脱钩；首轮获奖若终轮获更高奖只补差额，差额回到奖池。",
   "note": "主办方：NSF AI Institute in Dynamic Systems、哈佛、哥伦比亚、华盛顿大学与 Kajima；优胜方案有机会在三栋真实建筑上测试。",
   "priority": 3,
-  "verifiedAt": "2026-11-24T13:30:00+08:00",
+  "verifiedAt": "2026-12-08T13:22:14+08:00",
   "verifiedBy": "agent",
   "eligibility": "open",
   "sources": [
@@ -3935,23 +3959,23 @@
   "old": [],
   "verification": {
    "state": "verified",
-   "attemptedAt": "2026-11-24T13:30:00+08:00",
+   "attemptedAt": "2026-12-08T13:22:14+08:00",
    "evidence": [
     {
      "quote": "January 15, 2027 - Final Submission Deadline.",
      "url": "https://www.kaggle.com/competitions/neurips-2026-smart-buildings"
     },
     {
-     "quote": "January 3, 2027 - Entry Deadline. You must accept the competition rules before this date in order to compete.",
+     "quote": "January 3, 2027 - Entry Deadline.",
      "url": "https://www.kaggle.com/competitions/neurips-2026-smart-buildings"
     },
     {
-     "quote": "November 13, 2026 - Round One Paper Submission Date.",
+     "quote": "December 13, 2026 - NeurIPS Workshop in Paris",
      "url": "https://www.kaggle.com/competitions/neurips-2026-smart-buildings"
     }
    ],
-   "runId": "workbuddy-agent-2026-11-24",
-   "verifiedAt": "2026-11-24T13:30:00+08:00"
+   "runId": "workbuddy-agent-2026-12-08",
+   "verifiedAt": "2026-12-08T13:22:14+08:00"
   },
   "paper": "独立论文赛道，OpenReview 提交，论文奖 $15K"
  },
@@ -7139,7 +7163,7 @@
   "warning": "",
   "note": "",
   "priority": 2,
-  "verifiedAt": "2026-11-23T10:40:00+08:00",
+  "verifiedAt": "2026-12-08T13:22:14+08:00",
   "verifiedBy": "agent",
   "eligibility": "open",
   "venue": "",
@@ -7150,19 +7174,23 @@
   ],
   "verification": {
    "state": "verified",
-   "attemptedAt": "2026-11-23T10:40:00+08:00",
-   "verifiedAt": "2026-11-23T10:40:00+08:00",
-   "runId": "workbuddy-agent-2026-11-23",
+   "attemptedAt": "2026-12-08T13:22:14+08:00",
    "evidence": [
     {
-     "url": "https://www.kaggle.com/competitions/name-that-llm",
-     "quote": "January 13, 2027 - Final Submission Deadline."
+     "quote": "January 13, 2027 - Final Submission Deadline.",
+     "url": "https://www.kaggle.com/competitions/name-that-llm"
     },
     {
-     "url": "https://www.kaggle.com/competitions/name-that-llm",
-     "quote": "January 6, 2027 - Entry Deadline."
+     "quote": "January 6, 2027 - Entry Deadline.",
+     "url": "https://www.kaggle.com/competitions/name-that-llm"
+    },
+    {
+     "quote": "8,561 Teams",
+     "url": "https://www.kaggle.com/competitions/name-that-llm"
     }
-   ]
+   ],
+   "runId": "workbuddy-agent-2026-12-08",
+   "verifiedAt": "2026-12-08T13:22:14+08:00"
   }
  },
  {
@@ -7387,7 +7415,7 @@
   "venue": "",
   "eligibility": "open",
   "priority": 4,
-  "verifiedAt": "2026-11-20T10:07:00+08:00",
+  "verifiedAt": "2026-12-08T13:22:14+08:00",
   "verifiedBy": "agent",
   "sources": [
    {
@@ -7402,23 +7430,19 @@
   "old": [],
   "verification": {
    "state": "verified",
-   "attemptedAt": "2026-11-20T10:07:00+08:00",
+   "attemptedAt": "2026-12-08T13:22:14+08:00",
    "evidence": [
     {
-     "quote": "28 clinically relevant tasks with 28,824 annotated medical reports from five Dutch care centers",
+     "quote": "features 28 Clinically Relevant Tasks",
      "url": "https://dragon.grand-challenge.org/"
     },
     {
-     "quote": "Whether you are a student or a seasoned researcher",
-     "url": "https://dragon.grand-challenge.org/"
-    },
-    {
-     "quote": "Register: Get started by registering on the Grand Challenge platform and joining the challenge",
+     "quote": "28,824 annotated medical reports from five Dutch care centers",
      "url": "https://dragon.grand-challenge.org/"
     }
    ],
-   "runId": "workbuddy-agent-2026-11-20",
-   "verifiedAt": "2026-11-20T10:07:00+08:00"
+   "runId": "workbuddy-agent-2026-12-08",
+   "verifiedAt": "2026-12-08T13:22:14+08:00"
   }
  },
  {
@@ -7439,7 +7463,7 @@
    "timezone": "unknown"
   },
   "submit": {
-   "text": "两任务均在 CodaBench 提交（Task 1 = 15724，Task 2 = 15955）；截止日与评审方式本轮未能核实（CodaBench 站点网络不可达）",
+   "text": "两任务均在 CodaBench 提交（Task 1 PSMAReg = 15724，Task 2 Learn2Breath = 15955）；官网只写 2026 年在 MICCAI 2026（Strasbourg）举办、5/26 kick-off，未公布提交截止；CodaBench 站本轮仍不可达（Anubis 反爬）",
    "day": null,
    "instant": null,
    "kind": "unknown",
@@ -7454,7 +7478,7 @@
   "venue": "MICCAI 2026 · Strasbourg",
   "eligibility": "open",
   "priority": 4,
-  "verifiedAt": "2026-11-20T10:07:00+08:00",
+  "verifiedAt": "2026-12-08T13:22:14+08:00",
   "verifiedBy": "agent",
   "sources": [
    {
@@ -7465,7 +7489,7 @@
   "old": [],
   "verification": {
    "state": "verified",
-   "attemptedAt": "2026-11-20T10:07:00+08:00",
+   "attemptedAt": "2026-12-08T13:22:14+08:00",
    "evidence": [
     {
      "quote": "Learn2Reg 2026 will be held at MICCAI 2026 in Strasbourg.",
@@ -7476,8 +7500,8 @@
      "url": "https://learn2reg.grand-challenge.org/"
     }
    ],
-   "runId": "workbuddy-agent-2026-11-20",
-   "verifiedAt": "2026-11-20T10:07:00+08:00"
+   "runId": "workbuddy-agent-2026-12-08",
+   "verifiedAt": "2026-12-08T13:22:14+08:00"
   },
   "paper": "以 MICCAI 论文与 workshop 展示为主要产出"
  },
@@ -7513,7 +7537,7 @@
   "warning": "团队人数上限与地域限制赛页未列，须查 Competition Rules；终交是电路压缩包而非预测文件，评分一次约 45 分钟，且 dfthcsos 任何 ANGLE 电路宽于 128 qubit 会被拒。",
   "note": "10/22 开赛；Kaggle featured 列表发现，与已有赛事无重复入口。",
   "priority": 3,
-  "verifiedAt": "2026-11-24T13:30:00+08:00",
+  "verifiedAt": "2026-12-08T13:22:14+08:00",
   "sources": [
    {
     "label": "official",
@@ -7526,23 +7550,19 @@
   "verifiedBy": "agent",
   "verification": {
    "state": "verified",
-   "attemptedAt": "2026-11-24T13:30:00+08:00",
+   "attemptedAt": "2026-12-08T13:22:14+08:00",
    "evidence": [
     {
-     "quote": "January 20, 2027 - Final Submission Deadline.",
+     "quote": "January 20, 2027 - Final Submission Deadline and Longest Leader Prize Deadline.",
      "url": "https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation"
     },
     {
-     "quote": "January 13, 2027 - Entry Deadline. You must accept the competition rules before this date in order to compete.",
-     "url": "https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation"
-    },
-    {
-     "quote": "November 20, 2026 - Mid-Competition Milestone Prize.",
+     "quote": "January 13, 2027 - Entry Deadline.",
      "url": "https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation"
     }
    ],
-   "runId": "workbuddy-agent-2026-11-24",
-   "verifiedAt": "2026-11-24T13:30:00+08:00"
+   "runId": "workbuddy-agent-2026-12-08",
+   "verifiedAt": "2026-12-08T13:22:14+08:00"
   }
  },
  {
@@ -7635,7 +7655,7 @@
   "warning": "没有部分分：任一程序非法即整份提交被拒；Rudolph Prize 只看榜首驻留时长，与最终名次无关；1,000 题全量计分，不接受只交部分题。",
   "note": "",
   "priority": 4,
-  "verifiedAt": "2026-11-19T15:40:00+08:00",
+  "verifiedAt": "2026-12-08T13:22:14+08:00",
   "verifiedBy": "agent",
   "sources": [
    {
@@ -7647,18 +7667,23 @@
   "venue": "",
   "verification": {
    "state": "verified",
-   "verifiedAt": "2026-11-19T15:40:00+08:00",
-   "runId": "workbuddy-agent-2026-11-19",
+   "attemptedAt": "2026-12-08T13:22:14+08:00",
    "evidence": [
     {
-     "url": "https://www.kaggle.com/competitions/santa-2026",
-     "quote": "January 28, 2027 - Final Submission Deadline."
+     "quote": "January 28, 2027 - Final Submission Deadline.",
+     "url": "https://www.kaggle.com/competitions/santa-2026"
     },
     {
-     "url": "https://www.kaggle.com/competitions/santa-2026",
-     "quote": "Rudolph Prize - $10,000"
+     "quote": "January 21, 2027 - Entry Deadline.",
+     "url": "https://www.kaggle.com/competitions/santa-2026"
+    },
+    {
+     "quote": "Rudolph Prize - $10,000",
+     "url": "https://www.kaggle.com/competitions/santa-2026"
     }
-   ]
+   ],
+   "runId": "workbuddy-agent-2026-12-08",
+   "verifiedAt": "2026-12-08T13:22:14+08:00"
   }
  },
  {
@@ -7671,27 +7696,27 @@
   ],
   "task": "用 Aura VR 可穿戴设备的原始 EMG（含 IMU）识别手势，评测留出被试的跨人泛化，指标 macro-F1。",
   "entry": {
-   "text": "报名开放中；页面未公布 Entry 截止",
+   "text": "Start Oct 28, 2026；无单独报名截止（随赛事 Close 一并结束）",
    "day": null,
    "instant": null,
    "kind": "unknown",
    "timezone": "unknown"
   },
   "submit": {
-   "text": "Kaggle 页面未给出 Timeline 段落，只显示列表倒计时约 12 天（约 12/1 前后）；未核到确切截止日与时刻",
-   "day": null,
+   "text": "Close Dec 1, 2026（官网 Overview 只给日期、无时刻）→ 已截止",
+   "day": "2026-12-01",
    "instant": null,
-   "kind": "unknown",
+   "kind": "deadline",
    "timezone": "unknown"
   },
-  "requirements": "Kaggle 账号即可参赛；提交 CSV（ID + gesture 两列），按 sample_submission 的顺序覆盖全部测试 ID；可用 EMG、IMU 或两者融合，方法不限。",
+  "requirements": "Kaggle 账号即可参赛；提交 CSV（ID + gesture 两列），按 sample_submission 顺序覆盖全部测试 ID；可用 EMG、IMU 或两者融合，方法不限。核验时 458 队、930 名参赛者。",
   "award": "总奖池 $1,000：1st $1,000 + 证书；2nd / 3rd 仅证书。",
   "url": "https://www.kaggle.com/competitions/vr-calibration-free-emg-challenge-pieeg",
-  "status": "unclear",
-  "warning": "官方页没有 Timeline，截止日只能按列表倒计时估（约 12/1），未取到确切时刻；测试集为训练中未出现的被试，跨人泛化是评分核心。",
+  "status": "closed",
+  "warning": "",
   "note": "",
   "priority": 3,
-  "verifiedAt": "2026-11-19T15:40:00+08:00",
+  "verifiedAt": "2026-12-08T13:22:14+08:00",
   "verifiedBy": "agent",
   "sources": [
    {
@@ -7703,18 +7728,19 @@
   "venue": "",
   "verification": {
    "state": "verified",
-   "verifiedAt": "2026-11-19T15:40:00+08:00",
-   "runId": "workbuddy-agent-2026-11-19",
+   "attemptedAt": "2026-12-08T13:22:14+08:00",
    "evidence": [
     {
-     "url": "https://www.kaggle.com/competitions/vr-calibration-free-emg-challenge-pieeg",
-     "quote": "the test set will contain participants whose recordings are excluded from the training set"
+     "quote": "Close Dec 1, 2026",
+     "url": "https://www.kaggle.com/competitions/vr-calibration-free-emg-challenge-pieeg"
     },
     {
-     "url": "https://www.kaggle.com/competitions/vr-calibration-free-emg-challenge-pieeg",
-     "quote": "Total Prize Pool: 1,000"
+     "quote": "Total Prize Pool: 1,000",
+     "url": "https://www.kaggle.com/competitions/vr-calibration-free-emg-challenge-pieeg"
     }
-   ]
+   ],
+   "runId": "workbuddy-agent-2026-12-08",
+   "verifiedAt": "2026-12-08T13:22:14+08:00"
   }
  },
  {
@@ -7733,7 +7759,7 @@
    "timezone": "unknown"
   },
   "submit": {
-   "text": "Kaggle 页面未给出 Timeline 段落，列表倒计时约 3 个月（约 2027 年 2 月）；未核到确切截止日",
+   "text": "仍无 Timeline 段；赛页头部只显示 Start 约 1 个月前、Close 2 个月后（约 2027 年 2 月），未公布确切截止日",
    "day": null,
    "instant": null,
    "kind": "unknown",
@@ -7746,7 +7772,7 @@
   "warning": "截止日未公布（列表倒计时约 3 个月）；无榜单、纯评审制；notebook 必须私有且只能共享给指定账号，公开即违规；比率/归一化/模型特征一律不计分。",
   "note": "",
   "priority": 4,
-  "verifiedAt": "2026-11-19T15:40:00+08:00",
+  "verifiedAt": "2026-12-08T13:22:14+08:00",
   "verifiedBy": "agent",
   "sources": [
    {
@@ -7758,18 +7784,19 @@
   "venue": "",
   "verification": {
    "state": "verified",
-   "verifiedAt": "2026-11-19T15:40:00+08:00",
-   "runId": "workbuddy-agent-2026-11-19",
+   "attemptedAt": "2026-12-08T13:22:14+08:00",
    "evidence": [
     {
-     "url": "https://www.kaggle.com/competitions/soccer-feature-design-hackathon",
-     "quote": "At least 15 of your features must be of this kind."
+     "quote": "This is not a prediction competition. There is no leaderboard.",
+     "url": "https://www.kaggle.com/competitions/soccer-feature-design-hackathon"
     },
     {
-     "url": "https://www.kaggle.com/competitions/soccer-feature-design-hackathon",
-     "quote": "This is not a prediction competition. There is no leaderboard."
+     "quote": "Judging starts after the deadline. The winners are announced in the forum.",
+     "url": "https://www.kaggle.com/competitions/soccer-feature-design-hackathon"
     }
-   ]
+   ],
+   "runId": "workbuddy-agent-2026-12-08",
+   "verifiedAt": "2026-12-08T13:22:14+08:00"
   }
  },
  {
@@ -7788,20 +7815,20 @@
    "timezone": "unknown"
   },
   "submit": {
-   "text": "Kaggle 页面未给出 Timeline 段落，列表倒计时约 1 个月（约 12 月中下旬）；未核到确切截止日",
+   "text": "官网无 Timeline 段，11/19 与 12/8 两轮核验均未取到截止日；赛页头部只显示 Start 约 2 个月前，列表卡片倒计时 11/19 时约 1 个月",
    "day": null,
    "instant": null,
    "kind": "unknown",
    "timezone": "unknown"
   },
-  "requirements": "提交 CSV（每口井一行，curves 为 JSON 折线，null 表示断点）；每井 ≤300 条曲线、≤500 万点；数据仅限非商业用途（参赛、论坛、学术研究与教学）；获奖须提交可复现的完整代码与说明（不必公开）。",
+  "requirements": "提交 CSV（每口井一行，curves 为 JSON 折线，null 表示断点）；每井 ≤300 条曲线、≤500 万点；本赛不开放 Notebooks（Code 赛），数据须经公开 Dataset 挂载、提交走文件上传（可 zip）；数据仅限非商业用途（参赛、论坛、学术研究与教学）；获奖须提交可复现的完整代码与说明（不必公开）。",
   "award": "总奖池 $10,001：1st $3,001；第 2–8 名各 $1,000（按私榜评定）。",
   "url": "https://www.kaggle.com/competitions/rogii-2-wellbore-curve-tracing",
   "status": "unclear",
-  "warning": "截止日未公布（列表倒计时约 1 个月）；这是曲线实例分割而非语义分割，一条曲线断成几段或两条并成一条都会扣分；提交文件可达数百 MB，须压缩上传。",
+  "warning": "截止日始终未公布（赛页无 Timeline）；这是曲线实例分割而非语义分割，一条曲线断成几段或两条并成一条都会扣分；提交文件可达数百 MB，须压缩上传。",
   "note": "",
   "priority": 4,
-  "verifiedAt": "2026-11-19T15:40:00+08:00",
+  "verifiedAt": "2026-12-08T13:22:14+08:00",
   "verifiedBy": "agent",
   "sources": [
    {
@@ -7813,18 +7840,19 @@
   "venue": "",
   "verification": {
    "state": "verified",
-   "verifiedAt": "2026-11-19T15:40:00+08:00",
-   "runId": "workbuddy-agent-2026-11-19",
+   "attemptedAt": "2026-12-08T13:22:14+08:00",
    "evidence": [
     {
-     "url": "https://www.kaggle.com/competitions/rogii-2-wellbore-curve-tracing",
-     "quote": "The competition data are for non-commercial use only"
+     "quote": "Notebooks (Code tab) are not enabled for this competition",
+     "url": "https://www.kaggle.com/competitions/rogii-2-wellbore-curve-tracing"
     },
     {
-     "url": "https://www.kaggle.com/competitions/rogii-2-wellbore-curve-tracing",
-     "quote": "Total $10,001"
+     "quote": "Prizes are paid to the eight best participants (teams) on the private leaderboard",
+     "url": "https://www.kaggle.com/competitions/rogii-2-wellbore-curve-tracing"
     }
-   ]
+   ],
+   "runId": "workbuddy-agent-2026-12-08",
+   "verifiedAt": "2026-12-08T13:22:14+08:00"
   }
  },
  {
@@ -8016,6 +8044,130 @@
    ],
    "runId": "workbuddy-agent-2026-12-03",
    "verifiedAt": "2026-12-03T16:54:27+08:00"
+  }
+ },
+ {
+  "id": "tianchi-532537",
+  "title": "国际工程智能大赛 CAD+ · 工程图纸矢量重建（PNG2SVG）",
+  "platform": "天池",
+  "tags": [
+   "多模态",
+   "Agent",
+   "CV"
+  ],
+  "task": "把建筑施工图/结构施工图的 PNG 图纸重建成可编辑、可检索的 SVG：智能体须完成图像解析、图元重建、工程语义标注、文字识别与结果校验。",
+  "entry": {
+   "text": "报名与组队 2026-12-01 开启，2027-02-15 与初赛提交一并截止（官网赛制表：报名与初赛截止 2027年2月15日）",
+   "day": "2027-02-15",
+   "instant": null,
+   "kind": "deadline",
+   "timezone": "unknown"
+  },
+  "submit": {
+   "text": "初赛 2026-12-15 开放提交、每队每日最多 3 次，2027-02-15 截止；初赛各赛题前 10 名进复赛，2/26 前交代码包，2/16–3/11 封闭内网评测与专家复核，2027-03-12 公布获奖名单",
+   "day": "2027-02-15",
+   "instant": null,
+   "kind": "deadline",
+   "timezone": "unknown"
+  },
+  "requirements": "面向全社会开放（高校、科研院所、企业、OPC 与个人开发者），每队 1–5 人，同一赛题只能加入一队（可同时报另一赛题）；初赛交单个 zip 结果包、本地算力不限；复赛须交可运行智能体代码包，在无公网封闭内网运行，统一提供组委会指定的国产大模型 API，禁止人工描图/翻模/硬编码几何；逾期未交或跑不起来即取消资格、名额顺延。",
+  "award": "本赛题 ¥50,000（税前）：一等奖 ¥25,000、二等奖 ¥15,000、三等奖 ¥10,000 各 1 支队伍；赛道两赛题独立评奖、合计 ¥100,000",
+  "url": "https://tianchi.aliyun.com/competition/entrance/532537",
+  "status": "open",
+  "warning": "复赛必须在无公网封闭内网、用组委会指定的国产大模型 API 重跑，初赛本地可用的外部模型或权重届时可能失效；初赛榜单按历史最高总分排名、同分先达成者优先。",
+  "note": "华建集团牵头、同济大学合作；赛道内两个赛题（PNG2SVG / CAD2BIM）分别排名与评奖。",
+  "priority": 3,
+  "verifiedAt": "2026-12-08T13:22:14+08:00",
+  "sources": [
+   {
+    "label": "official",
+    "url": "https://tianchi.aliyun.com/competition/entrance/532537"
+   }
+  ],
+  "old": [],
+  "venue": "",
+  "verifiedBy": "agent",
+  "verification": {
+   "state": "verified",
+   "attemptedAt": "2026-12-08T13:22:14+08:00",
+   "evidence": [
+    {
+     "quote": "报名与初赛截止 2027年2月15日",
+     "url": "https://tianchi.aliyun.com/competition/entrance/532537"
+    },
+    {
+     "quote": "初赛评测开启 2026年12月15日",
+     "url": "https://tianchi.aliyun.com/competition/entrance/532537"
+    },
+    {
+     "quote": "大赛面向全社会开放，高等院校、科研院所、相关企业、OPC（一人公司）创业团队及个人开发者均可报名参赛",
+     "url": "https://tianchi.aliyun.com/competition/entrance/532537"
+    }
+   ],
+   "runId": "workbuddy-agent-2026-12-08",
+   "verifiedAt": "2026-12-08T13:22:14+08:00"
+  }
+ },
+ {
+  "id": "tianchi-532538",
+  "title": "国际工程智能大赛 CAD+ · 基于 CAD 图纸的 BIM 重建（CAD2BIM）",
+  "platform": "天池",
+  "tags": [
+   "3D",
+   "多模态",
+   "Agent"
+  ],
+  "task": "从成套建筑施工图与结构施工图（DXF）重建符合 IFC2X3/IFC4 的 BIM 模型，覆盖梁、板与基础、屋面、柱、墙、门窗与幕墙、楼梯、栏杆八类构件，须跨图关联、构件识别与自检修正。",
+  "entry": {
+   "text": "报名与组队 2026-12-01 开启，2027-02-15 与初赛提交一并截止（官网赛制表：报名与初赛截止 2027年2月15日）",
+   "day": "2027-02-15",
+   "instant": null,
+   "kind": "deadline",
+   "timezone": "unknown"
+  },
+  "submit": {
+   "text": "初赛 2026-12-15 开放提交、每队每日最多 3 次，2027-02-15 截止；初赛各赛题前 10 名进复赛，2/26 前交代码包，2/16–3/11 封闭内网评测与专家复核，2027-03-12 公布获奖名单",
+   "day": "2027-02-15",
+   "instant": null,
+   "kind": "deadline",
+   "timezone": "unknown"
+  },
+  "requirements": "面向全社会开放（高校、科研院所、企业、OPC 与个人开发者），每队 1–5 人，同一赛题只能加入一队（可同时报另一赛题）；初赛交单个 zip 结果包、本地算力不限；复赛须交可运行智能体代码包，在无公网封闭内网运行，统一提供组委会指定的国产大模型 API，禁止人工描图/翻模/硬编码几何；逾期未交或跑不起来即取消资格、名额顺延。",
+  "award": "本赛题 ¥50,000（税前）：一等奖 ¥25,000、二等奖 ¥15,000、三等奖 ¥10,000 各 1 支队伍；赛道两赛题独立评奖、合计 ¥100,000",
+  "url": "https://tianchi.aliyun.com/competition/entrance/532538",
+  "status": "open",
+  "warning": "交付物须通过 IFC2X3 或 IFC4 校验，八类构件缺一类即失分；复赛同样在封闭内网用指定国产大模型 API 重跑，禁止人工修模与硬编码。",
+  "note": "华建集团牵头、同济大学合作；与 PNG2SVG 同属 CAD+ 赛道，独立排名与评奖。",
+  "priority": 3,
+  "verifiedAt": "2026-12-08T13:22:14+08:00",
+  "sources": [
+   {
+    "label": "official",
+    "url": "https://tianchi.aliyun.com/competition/entrance/532538"
+   }
+  ],
+  "old": [],
+  "venue": "",
+  "verifiedBy": "agent",
+  "verification": {
+   "state": "verified",
+   "attemptedAt": "2026-12-08T13:22:14+08:00",
+   "evidence": [
+    {
+     "quote": "报名与初赛截止 2027年2月15日",
+     "url": "https://tianchi.aliyun.com/competition/entrance/532538"
+    },
+    {
+     "quote": "交付符合IFC标准（IFC2X3或IFC4）的建筑信息模型",
+     "url": "https://tianchi.aliyun.com/competition/entrance/532538"
+    },
+    {
+     "quote": "每支参赛队伍人数为 1～5 人",
+     "url": "https://tianchi.aliyun.com/competition/entrance/532538"
+    }
+   ],
+   "runId": "workbuddy-agent-2026-12-08",
+   "verifiedAt": "2026-12-08T13:22:14+08:00"
   }
  }
 ]
